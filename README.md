@@ -1,1 +1,1 @@
-# Trixie64_xfce_fusilli_beta3
+# Trixie64_xfce_fusilli
